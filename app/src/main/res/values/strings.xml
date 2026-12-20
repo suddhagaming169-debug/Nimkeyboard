@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Nimkeyboard</string>
+    <string name="ime_name">Nimkeyboard</string>
+    <string name="tagline">English &amp; සිංහල keyboard</string>
+
+    <string name="step1_title">Step 1 · Enable the keyboard</string>
+    <string name="step1_button">Open keyboard settings</string>
+    <string name="step2_title">Step 2 · Select Nimkeyboard</string>
+    <string name="step2_button">Choose keyboard</string>
+    <string name="status_enabled">✓ Nimkeyboard is enabled</string>
+    <string name="status_not_enabled">Not enabled yet. Turn on “Nimkeyboard” in the list.</string>
+    <string name="status_selected">✓ Nimkeyboard is your current keyboard</string>
+    <string name="status_not_selected">Not selected yet. Pick “Nimkeyboard” to start using it.</string>
+
+    <string name="try_title">Try it</string>
+    <string name="try_hint">Type here to test the keyboard…</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="setting_haptic">Vibrate on keypress</string>
+    <string name="setting_sound">Sound on keypress</string>
+    <string name="setting_autocap">Auto-capitalise sentences</string>
+    <string name="setting_double_space">Double-space types a full stop</string>
+    <string name="setting_theme">Theme</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="setting_height">Key height</string>
+    <string name="height_small">Small</string>
+    <string name="height_medium">Medium</string>
+    <string name="height_large">Large</string>
+
+    <string name="tips_title">Tips</string>
+    <string name="tips_body">• Tap the සිං / EN key to switch between English and Sinhala. Long-press it to change keyboard.\n• Sinhala: the first page has consonants (long-press a key to type the letter shown in its corner). Tap ⇧ for vowels and vowel signs; double-tap ⇧ to keep that page.\n• Long-press . and , for ? and !\n• Hold ⌫ to delete quickly.</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="nim_bg">#121512</color>
+    <color name="nim_card">#1E231F</color>
+    <color name="nim_text">#E8EEE8</color>
+    <color name="nim_text_secondary">#9AA79B</color>
+    <color name="nim_green">#66BB6A</color>
+</resources>
